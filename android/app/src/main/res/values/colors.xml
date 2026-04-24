@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#6366F1</color>
+    <color name="primary_dark">#4F46E5</color>
+    <color name="accent">#8B5CF6</color>
+
+    <color name="background">#1A1A2E</color>
+    <color name="surface">#16213E</color>
+    <color name="surface_variant">#2A2A4A</color>
+
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+
+    <color name="success">#44FF44</color>
+    <color name="error">#EF4444</color>
+
+    <!-- Conversation state colors -->
+    <color name="listening">#22C55E</color>
+    <color name="recording">#DC2626</color>
+    <color name="processing">#F59E0B</color>
+    <color name="speaking">#3B82F6</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

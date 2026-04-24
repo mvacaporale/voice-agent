@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Voice Agent</string>
+
+    <!-- Status -->
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_connecting">Connecting...</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_listening">Listening...</string>
+    <string name="status_recording">Recording...</string>
+    <string name="status_processing">Processing...</string>
+    <string name="status_speaking">Speaking...</string>
+
+    <!-- Buttons -->
+    <string name="btn_start_conversation">Start Conversation</string>
+    <string name="btn_stop_conversation">Stop Conversation</string>
+    <string name="btn_send">Send</string>
+    <string name="btn_connect">Connect</string>
+
+    <!-- Input -->
+    <string name="hint_message">Type a message...</string>
+    <string name="hint_server_url">Server URL</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Voice Recording</string>
+    <string name="notification_channel_description">Shows when voice recording is active</string>
+    <string name="notification_title">Voice Agent Active</string>
+    <string name="notification_text">Recording in progress</string>
+    <string name="notification_title_hands_free">Hands-Free Conversation</string>
+    <string name="notification_text_hands_free">Listening for your voice...</string>
+    <string name="notification_action_stop">Stop</string>
+
+    <!-- Permissions -->
+    <string name="permission_microphone_title">Microphone Permission</string>
+    <string name="permission_microphone_message">Voice Agent needs microphone access to record your voice.</string>
+    <string name="permission_notification_title">Notification Permission</string>
+    <string name="permission_notification_message">Voice Agent needs notification permission to show recording status.</string>
+
+    <!-- Errors -->
+    <string name="error_connection_failed">Connection failed</string>
+    <string name="error_recording_failed">Recording failed</string>
+    <string name="error_permission_denied">Permission denied</string>
+    <string name="error_processing_timeout">Processing timed out. Please try again.</string>
+    <string name="error_not_connected">Not connected to server</string>
+</resources>
